@@ -1,0 +1,54 @@
+*{
+    margin: 0;
+}
+
+.registerPage{
+    width: 100vw;
+    height: 100vh;
+    background: linear-gradient(rgba(8, 228, 220,0.2),rgba(255, 174, 0,0.2)), url(https://cdn.pixabay.com/photo/2020/12/27/14/37/woman-5864279_1280.jpg) center;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.registerWrapper{
+    width: 400px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+.registerTitle{
+    font-size: 22px;
+    font-weight: 500;
+}
+
+.registerForm{
+    display: flex;
+    min-width: 40%;
+    margin: 20px;
+    gap: 20px;
+    flex-direction: column;
+}
+
+.registerForm input{
+    border-radius: 10px;
+    border: 1px solid lightblue;
+    padding: 10px;
+}
+
+.registerButton{
+    padding: 10px;
+    border: none;
+    border: 1px solid lightblue;
+    background-color: white;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+@media screen and (max-width: 380px){
+    .registerWrapper{
+        width: 80%;
+    }
+}

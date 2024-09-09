@@ -1,0 +1,244 @@
+.cartBagImg{
+    width: 200px;
+    height: 300px;
+    border-radius: 10px;
+    border: 1px solid coral;
+}
+
+.cartBagItem{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.cartBagItem button{
+    position: relative;
+    z-index: 8;
+    height: fit-content;
+    border: 1px solid lightblue;
+    border-radius: 50px;
+    padding: 10px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    margin-right: 10px;
+}
+
+.cartBagItem button:hover{
+    background-color: lightblue;
+    color: white;
+}
+
+.cartBagItemButton{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cartBagItemInfo{
+    display: flex;
+    align-items: center;
+}
+
+.cartWrapper{
+    padding: 20px;
+}
+
+.cartTop{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 10px;
+}
+
+.cartBottom{
+    display: flex;
+    justify-content: space-between;
+}
+
+.cartClearBag{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.cartTitle{
+    text-align: center;
+    margin: 70px;
+}
+
+.cartTopButton{
+    padding: 10px;
+    border: 1px solid lightblue;
+    background-color: white;
+    border-radius: 10px;
+}
+
+.cartTopTexts{
+
+}
+
+.cartTopText{
+    cursor: pointer;
+    margin: 0px 10px;
+    text-shadow: 1px 1px 2px lightblue;
+}
+
+.cartInfo{
+    display: flex;
+}
+
+.cartSummary{
+    border: 0.4px solid lightgray;
+    border-radius: 10px;
+    padding: 20px;
+    height: 50vh;
+    margin-top: 20px;
+    margin-left: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.cartTopButtonB{
+    border: 1px solid coral;
+    padding: 10px;
+    background-color: black;
+    color: white;
+    border-radius: 10px;
+}
+
+.cartClearBag button{
+    border: 1px solid coral;
+    border-radius: 10px;
+    padding: 10px 70px;
+    color: white;
+    background-color: black;
+    transition: 1s all ease;
+}
+
+.cartClearBag button:hover{
+    cursor: pointer;
+    background-color: white;
+    color: black;
+}
+
+.cartProduct{
+    display: flex;
+    justify-content: space-between;
+}
+
+.cartProductDetail{
+    flex: 2;
+    display: flex;
+}
+
+.cartDetails{
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+
+.cartProductId{
+
+}
+
+.cartProductColor{
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: black;
+}
+
+.cartProductSize{
+
+}
+
+.cartPirceDetail{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.cartImg{
+    width: 200px;
+}
+
+.cartProductAmountContainer{
+    display: flex;
+    align-items: center;
+}
+
+.cartProductAmount{
+    margin: 10px;
+}
+
+.cartSummaryItem{
+    margin: 30px 0px;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    font-size: 80px;
+}
+
+.cartSummaryButton{
+    border: 1px solid black;
+    border-radius: 10px;
+    width: 100%;
+    padding: 10px;
+    background-color: black;
+    color: white;
+    transition: all 0.2s ease;
+}
+
+.cartSummaryButton:hover{
+    background-color: white;
+    color: black;
+}
+
+.cartBagNoItems{
+    display: flex;
+    justify-content: center;
+    margin-top: 100px;
+}
+
+.errorOrder{
+    font-size: 20px;
+    background-color: coral;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+
+
+@media screen and (max-width: 1080px){
+    .cartWrapper{
+        padding: 10px;
+    }
+    .cartTopTexts{
+        display: none;
+    }
+    .cartBottom{
+        flex-direction: column;
+    }
+    .cartProduct{
+        flex-direction: column;
+    }
+    .cartProductAmount{
+        margin: 5px 15px;
+    }
+    .cartProductPrice{
+        margin-bottom: 20px;
+    }
+    .cartInfo{
+        display: flex;
+        flex-direction: column;
+    }
+}
+

@@ -1,0 +1,72 @@
+.likedHeader{
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+    gap: 10px;
+}
+
+.likedItems{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 100px;
+}
+
+.likedError{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 80px;
+}
+
+.likedImg{
+    border-radius: 10px;
+    width: 200px;
+    height: 300px;
+}
+
+.likedButtonClear{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10px;
+}
+
+.likedButtonClear button{
+    border: 1px solid coral;
+    color: white;
+    background-color: black;
+    border-radius: 10px;
+    padding: 10px 70px;
+    transition: 1s all ease;
+}
+
+.likedButtonClear button:hover{
+    cursor: pointer;
+    background-color: white;
+    color: black;
+}
+
+.likedItemContainer{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin: 10px;
+    position: relative;
+}
+
+.likedItemContainer button{
+    position: absolute;
+    bottom: 10%;
+    left: 10%;
+    z-index: 8;
+    border: 1px solid lightblue;
+    cursor: pointer;
+    border-radius: 50px;
+    padding: 7px 10px;
+    transition: all 0.2s ease;
+}
+
+.likedItemContainer button:hover{
+    background-color: lightblue;
+    color: white;
+}

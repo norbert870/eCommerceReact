@@ -1,0 +1,41 @@
+.filterContainer{
+    display: flex;
+    justify-content: space-between;
+}
+
+.filter{
+    margin: 20px;
+}
+
+.productListTitle{
+    margin: 20px;
+    text-align: center;
+    text-transform: uppercase;
+    color: white;
+    text-shadow: 18px 18px black;
+}
+
+.filterText{
+    font-size: 20px;
+    margin-right: 20px;
+}
+
+.filterSelect{
+    border: 1px solid coral;
+    margin: 2px;
+    cursor: pointer;
+}
+
+@media screen and (max-width: 380px){
+    .filter{
+        width: 0px 20px;
+        display: flex;
+        flex-direction: column;
+    }
+    .filterText{
+        margin-right: 0px;
+    }
+    .filterSelect{
+        margin: 10px 0px;
+    }
+}

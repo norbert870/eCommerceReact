@@ -1,0 +1,11 @@
+.infoInfo{
+    height: 100%;
+}
+
+.infoContent{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 20px;
+}

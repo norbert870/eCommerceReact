@@ -1,0 +1,7 @@
+.app{
+  background: linear-gradient(rgb(48, 103, 118), rgb(27, 72, 87));
+}
+
+::-webkit-scrollbar{
+  display: none;
+}

@@ -1,0 +1,52 @@
+*{
+    margin: 0;
+}
+
+.loginPage{
+    width: 100vw;
+    height: 100vh;
+    background: linear-gradient(rgba(237, 222, 12, 0.330),rgba(0, 106, 255, 0.37)), url(https://cdn.pixabay.com/photo/2020/12/27/14/37/woman-5864279_1280.jpg) center;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.loginWrapper{
+    width: 400px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+
+.loginForm input{
+    border-radius: 10px;
+    border: 1px solid lightblue;
+    padding: 10px;
+}
+
+.loginButton{
+    border: 1px solid lightblue;
+    background-color: white;
+    padding: 20px;
+    cursor: pointer;
+}
+
+.loginForm{
+    display: flex;
+    margin: 20px;
+    gap: 20px;
+    min-width: 40%;
+    flex-direction: column;
+}
+
+.loginInput{
+    height: 40px;
+}
+
+@media screen and (max-width: 380px){
+    .loginWrapper{
+        width: 80%;
+    }
+}

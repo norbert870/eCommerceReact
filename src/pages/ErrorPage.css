@@ -1,0 +1,25 @@
+.errorPage{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: balck;
+    color: white;
+    gap: 20px;
+    background: url("https://cdn.pixabay.com/photo/2019/04/03/18/11/woman-4100999_1280.jpg");
+    background-size: cover;
+}
+
+.errorPageBack{
+    color: coral;
+    cursor: pointer;
+    background-color: black;
+    padding: 17px;
+    border-radius: 20px;
+}
+
+.errorPageBack:hover{
+    transform: scale(110%);
+    box-shadow: 10px 10px 17px black;
+}
